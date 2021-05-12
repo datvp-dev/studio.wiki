@@ -7,3 +7,8 @@ sau đó ông chạy `git push ionic deploy`
 
 Vào `ionic.config.json` xóa id app đi và chạy lại.  
 tài khoản `ionic@ptminder.com/PTminder2015!`
+
+
+tài khoảng tracker: `lion@ptminder.com`
+
+pass `lion@ncsoft`
